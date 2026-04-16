@@ -123,6 +123,89 @@ nav ul li a.activo::after {
   z-index: 1;
 }
 
+.contenido-principal {
+  padding: 2rem 2rem 3rem;
+  box-sizing: border-box;
+}
+
+.fila-articulos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+h1 {
+  font-family: var(--fuente-titulo);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgb(0, 70, 0);
+  margin-bottom: 0.75rem;
+}
+
+.fila-articulos article {
+  min-width: 0;
+}
+
+.fila-articulos article h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgb(0, 70, 0);
+  margin-bottom: 0.75rem;
+}
+
+.fila-articulos article iframe {
+  display: block;
+  border: none;
+  width: 100%;
+}
+
+.article-links {
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+  margin-top: 0.6rem;
+  align-items: flex-start;
+}
+
+.article-links a {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgb(0, 100, 0);
+  border-bottom: 1px solid rgba(38, 156, 6, 0.4);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.article-links a:hover {
+  color: rgba(38, 156, 6, 0.95);
+  border-color: rgba(38, 156, 6, 0.95);
+}
+
+.article-links a h3{
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgb(0, 100, 0);
+  border-bottom: 1px solid rgba(38, 156, 6, 0.4);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.article-links a h3:hover {
+  color: rgba(38, 156, 6, 0.95);
+  border-color: rgba(38, 156, 6, 0.95);
+}
+
+.separador {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  margin: 2rem 0;
+}
+
 nav ul li.dropdown {
   position: relative;
 }
