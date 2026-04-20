@@ -87,6 +87,10 @@ nav ul li a.activo {
   color:whitesmoke;
 }
 
+a.activo {
+  color:whitesmoke;
+}
+
 nav ul li a.activo::after {
   width: 100%;
 }
@@ -245,6 +249,27 @@ nav ul li .submenu li a:hover {
 
 li.dropdown > :before {
   content: '▾ ';
+}
+
+footer {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background-color: rgba(191, 191, 191, 0.95);
+  border-top: 1px solid rgba(232, 116, 59, 0.2);
+  box-sizing: border-box;
+}
+
+footer span {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: whitesmoke;
 }
 
 
